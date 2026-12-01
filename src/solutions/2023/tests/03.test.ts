@@ -1,9 +1,9 @@
+import { describe, test, expect } from 'bun:test';
 import { readInput } from '../../../lib/input.ts';
 import { getGearRatios } from '../03/getGearRatios.ts';
 import { getPartNumbers } from '../03/getPartNumbers.ts';
 import { solution as solution1 } from '../03/part1.ts';
 import { solution as solution2 } from '../03/part2.ts';
-import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(3, '2023');
 const testsInput = `467..114..

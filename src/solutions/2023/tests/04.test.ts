@@ -1,9 +1,9 @@
+import { describe, test, expect } from 'bun:test';
 import { readInput } from '../../../lib/input.ts';
 import { getPoints } from '../04/getPoints.ts';
 import { getScratchcards } from '../04/getScratchcards.ts';
 import { solution as solution1 } from '../04/part1.ts';
 import { solution as solution2 } from '../04/part2.ts';
-import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(4, '2023');
 const testsInput = `Card 1: 41 48 83 86 17 | 83 86  6 31 17  9 48 53

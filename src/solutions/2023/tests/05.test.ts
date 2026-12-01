@@ -1,7 +1,7 @@
+import { describe, test, expect } from 'bun:test';
 import { readInput } from '../../../lib/input.ts';
 import { getLowestLocation } from '../05/getLowestLocation.ts';
 import { solution as solution1 } from '../05/part1.ts';
-import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(5, '2023');
 const testsInput = `seeds: 79 14 55 13

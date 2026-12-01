@@ -1,9 +1,9 @@
+import { describe, test, expect } from 'bun:test';
 import { readInput } from '../../../lib/input.ts';
 import { getPointsForRace } from '../06/getPointsForRace.ts';
 import { getPointsForRaces } from '../06/getPointsForRaces.ts';
 import { solution as solution1 } from '../06/part1.ts';
 import { solution as solution2 } from '../06/part2.ts';
-import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(6, '2023');
 const testsInput = `Time:      7  15   30

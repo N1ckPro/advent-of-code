@@ -1,6 +1,6 @@
+import { describe, test, expect } from 'bun:test';
 import { solution as solution1 } from '../17/part1.ts';
 import { solution as solution2 } from '../17/part2.ts';
-import { describe, test, expect } from 'bun:test';
 
 const input1 = `2413432311323
 3215453535623

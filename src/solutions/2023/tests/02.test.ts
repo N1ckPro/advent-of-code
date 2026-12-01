@@ -1,9 +1,9 @@
+import { describe, test, expect } from 'bun:test';
 import { readInput } from '../../../lib/input.ts';
 import { checkSets } from '../02/checkSets.ts';
 import { getMinCubes } from '../02/getMinCubes.ts';
 import { solution as solution1 } from '../02/part1.ts';
 import { solution as solution2 } from '../02/part2.ts';
-import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(2, '2023');
 describe('Sets should be checked correctly', () => {
