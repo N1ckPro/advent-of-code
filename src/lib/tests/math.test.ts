@@ -1,4 +1,5 @@
 import { greatestCommonDivisor, lowestCommonMultiple } from '../math.ts';
+import { describe, test, expect } from 'bun:test';
 
 describe('Math functions should work correctly', () => {
 	test('greatestCommonDivisor', () => {

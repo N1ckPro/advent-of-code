@@ -1,18 +1,19 @@
 {
 	"compilerOptions": {
+		"lib": ["ESNext"],
+		"target": "ESNext",
+		"module": "preserve",
+		"moduleDetection": "force",
+		"types": ["bun", "node"],
 		"allowImportingTsExtensions": true,
 		"esModuleInterop": true,
 		"isolatedModules": true,
-		"lib": ["ESNext"],
-		"module": "NodeNext",
-		"moduleResolution": "NodeNext",
 		"noEmit": true,
 		"outDir": "dist",
 		"resolveJsonModule": true,
 		"skipLibCheck": true,
 		"sourceMap": true,
-		"strict": true,
-		"target": "ESNext"
+		"strict": true
 	},
-	"include": ["src/**/*.ts"]
+	"include": ["src/**/*.ts", "scripts/run.ts"]
 }

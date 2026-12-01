@@ -3,6 +3,7 @@ import { getNumber as getNumber1 } from '../01/getNumber1.ts';
 import { getNumber as getNumber2 } from '../01/getNumber2.ts';
 import { solution as solution1 } from '../01/part1.ts';
 import { solution as solution2 } from '../01/part2.ts';
+import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(1, '2023');
 describe('Numbers should be found correctly in strings', () => {

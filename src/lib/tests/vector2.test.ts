@@ -1,4 +1,5 @@
 import { Vector2 } from '../vector2.ts';
+import { describe, test, expect } from 'bun:test';
 
 const a = new Vector2(4, 2, 2);
 const b = new Vector2(2, 3);

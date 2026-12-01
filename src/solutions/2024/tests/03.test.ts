@@ -1,6 +1,7 @@
 import { readInput } from '../../../lib/input.ts';
 import { solution as solution1 } from '../03/part1.ts';
 import { solution as solution2 } from '../03/part2.ts';
+import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(3, '2024');
 const part1TestsInput = `xmul(2,4)%&mul[3,7]!@^do_not_mul(5,5)+mul(32,64]then(mul(11,8)mul(8,5))`.split(/\n/g);

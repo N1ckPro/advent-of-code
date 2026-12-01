@@ -14,13 +14,13 @@ export const solution: Solution<number> = (input: string[]) => {
 			if (character !== 'A') continue;
 
 			const northWest = new Vector2(x, y).addMotion(Direction.NORTH_WEST);
-			const northWestCharacter = input[northWest.y]?.[northWest.x];
+			const northWestCharacter = input[northWest.y]?.[northWest.x] as keyof typeof WordLetterMap;
 			if (!northWestCharacter || ['A', 'X'].includes(northWestCharacter)) continue;
 			const southEast = new Vector2(x, y).addMotion(Direction.SOUTH_EAST);
 			if (input[southEast.y]?.[southEast.x] !== WordLetterMap[northWestCharacter]) continue;
 
 			const northEast = new Vector2(x, y).addMotion(Direction.NORTH_EAST);
-			const northEastCharacter = input[northEast.y]?.[northEast.x];
+			const northEastCharacter = input[northEast.y]?.[northEast.x] as keyof typeof WordLetterMap;
 			if (!northEastCharacter || ['A', 'X'].includes(northEastCharacter)) continue;
 			const southWest = new Vector2(x, y).addMotion(Direction.SOUTH_WEST);
 			if (input[southWest.y]?.[southWest.x] !== WordLetterMap[northEastCharacter]) continue;

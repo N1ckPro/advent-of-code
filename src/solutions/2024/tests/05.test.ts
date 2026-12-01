@@ -1,6 +1,7 @@
 import { readInput } from '../../../lib/input.ts';
 import { solution as solution1 } from '../05/part1.ts';
 import { solution as solution2 } from '../05/part2.ts';
+import { describe, test, expect } from 'bun:test';
 
 const input = await readInput(5, '2024', false);
 const testsInput = `47|53
